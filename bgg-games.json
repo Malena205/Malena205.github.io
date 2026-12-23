@@ -1,5 +1,11 @@
 [
   {
+    "id": "1269",
+    "name": "Skip-Bo",
+    "href": "https://boardgamegeek.com/boardgame/1269",
+    "imgSrc": "https://cf.geekdo-images.com/aaUJua2zRXA6lqbVbNcBGg__original/img/dWxG7nwxGBijXQ1849TFwtym06I=/0x0/filters:format(jpeg)/pic8204244.jpg"
+  },
+  {
     "id": "432456",
     "name": "dnup",
     "href": "https://boardgamegeek.com/boardgame/432456",
@@ -64,11 +70,5 @@
     "name": "Century: Golem Edition",
     "href": "https://boardgamegeek.com/boardgame/232832",
     "imgSrc": "https://cf.geekdo-images.com/1bihoShOuqaCuZJXB3Q2gQ__original/img/fvGzpqyud6Oz1BWOe4gItWWb8P0=/0x0/filters:format(jpeg)/pic3936124.jpg"
-  },
-  {
-    "id": "224037",
-    "name": "Codenames: Duet",
-    "href": "https://boardgamegeek.com/boardgame/224037",
-    "imgSrc": "https://cf.geekdo-images.com/VG31TvBpKngZ8ztV-N4Dcg__original/img/w-FZ84fzPZSNCI1HtrsTOfLT2B4=/0x0/filters:format(png)/pic8911183.png"
   }
 ]
